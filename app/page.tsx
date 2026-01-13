@@ -24,9 +24,9 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-zinc-100 to-zinc-200 text-black px-6 py-10">
+    <div className="min-h-screen bg-linear-to-br from-zinc-100 to-zinc-200 text-black px-6 py-10">
       
-      {/* Header */}
+      
       <div className="flex flex-col items-center gap-4 mb-10">
         <h1 className="text-4xl font-bold tracking-wide">Blog App</h1>
         <button
@@ -37,7 +37,7 @@ export default function Home() {
         </button>
       </div>
 
-      {/* Blog Grid */}
+      
       <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
         {allBlogs.map((item) => (
           <div
